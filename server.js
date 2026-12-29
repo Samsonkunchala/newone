@@ -33,6 +33,10 @@ app.get("/employees", (req, res) => {
     ]);
 });
 
-app.listen(PORT, () => {
-    console.log(`Payroll application running on port ${PORT}`);
-});
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Payroll application running on port ${PORT}`);
+    });
+}
+
+module.exports = app;
