@@ -1,0 +1,31 @@
+
+{
+  "name": "payroll-app",
+  "version": "1.0.0",
+  "description": "Payroll Management Application for DevOps CI/CD Practice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "build": "node --check server.js"
+  },
+  "keywords": [
+    "payroll",
+    "devops",
+    "nodejs",
+    "ci-cd",
+    "kubernetes"
+  ],
+  "author": "Samson",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
