@@ -36,7 +36,7 @@ jobs:
         SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
       with:
         args: >
-          -Dsonar.projectKey=${{ vars.SONAR_PROJECT_KEY }}
+          -Dsonar.projectKey=Samsonkunchala_newone_42f47bde-4b7a-4c16-b61a-2aea78e1b83a
     - name: SonarQube Quality Gate
       uses: SonarSource/sonarqube-quality-gate-action@v1
       timeout-minutes: 5
