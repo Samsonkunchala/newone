@@ -37,6 +37,13 @@ jobs:
       with:
         args: >
           -Dsonar.projectKey=${{ vars.SONAR_PROJECT_KEY }}
+    - name: SonarQube Quality Gate
+      uses: SonarSource/sonarqube-quality-gate-action@v1
+        timeout-minutes: 5
+      env:
+       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      with:
+      scanMetadataReportFile: .scannerwork/report-task.txt
     - name: Set up Docker Buildx
       if: github.event_name == 'push'
       uses: docker/setup-buildx-action@v3
